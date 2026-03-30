@@ -1,0 +1,32 @@
+body {
+    background-color: #ac5b0e;
+}
+
+h1 {
+    color: #080604;
+}
+
+.hors {
+    color: rgb(78, 39, 25);
+    font-size: 24px;
+}
+
+.first {
+    color: rgb(255, 177, 149);
+}
+
+.img_hors {
+    width: 100%;
+}
+
+h3 {
+    color: #482604;
+}
+
+.horses {
+    width: 100%;
+}
+
+.link {
+    width: 100px;
+}
